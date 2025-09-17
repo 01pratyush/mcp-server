@@ -1,0 +1,12 @@
+name: Ollama Deepseek
+version: 0.0.1
+schema: v1
+models:
+  - provider: ollama
+    model: deepseek-r1:8b
+    defaultCompletionOptions:
+      contextLength: 8192
+    name: Ollama DeepSeek-R1
+    roles:
+      - chat
+      - edit
